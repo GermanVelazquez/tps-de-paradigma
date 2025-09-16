@@ -1,11 +1,17 @@
 import React from "react";
 import TaskItem from "../TaskItem";
 
-const TaskList = () => (
+const TaskList = ({ tasks, onDelete, onToggle }) => (
   <ul className="task-list">
-    <TaskItem text="Task N" />
-    <TaskItem text="Task N-1" />
-    <TaskItem text="Completed Task N-2" completed />
+    {tasks.map((task) => (
+      <TaskItem
+        key={task.id}
+        text={task.text}
+        completed={task.completed}
+        onDelete={() => onDelete(task.id)}
+        onToggle={() => onToggle(task.id)}
+      />
+    ))}
   </ul>
 );
 
