@@ -1,0 +1,90 @@
+/* Fuente pixel retro */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+  background-color: #222;
+  color: white;
+  font-family: 'Press Start 2P', cursive;
+}
+
+.app-container {
+  width: 500px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.title {
+  font-size: 18px;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px black;
+}
+
+.input-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  padding: 10px;
+  border: 3px solid #fff;
+  background-color: #000;
+  color: #0f0;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 12px;
+  width: 250px;
+}
+
+.add-btn {
+  background-color: #0f0;
+  border: 3px solid #fff;
+  padding: 10px;
+  font-family: 'Press Start 2P', cursive;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background-color: #00a000;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #333;
+  border: 3px solid #fff;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.task-item input[type="checkbox"] {
+  transform: scale(1.5);
+}
+
+.task-item span {
+  flex: 1;
+  margin-left: 10px;
+  text-align: left;
+}
+
+.task-item.completed span {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.delete-btn {
+  background: red;
+  border: 3px solid #fff;
+  padding: 5px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: darkred;
+}
