@@ -1,0 +1,211 @@
+
+// Fuente pixel retro
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+$primary: #ff9800;
+$card-bg: #333;
+$card-bg-light: #fff;
+
+body {
+	font-family: 'Press Start 2P', cursive;
+	background: #222;
+	color: #f4f4f4;
+	margin: 0;
+	min-height: 100vh;
+	transition: background 0.3s, color 0.3s;
+}
+
+.theme-dark {
+	background: #222 !important;
+	color: #f4f4f4 !important;
+}
+.theme-light {
+	background: #f4f4f4 !important;
+	color: #222 !important;
+}
+
+.app-container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: flex-start;
+	min-height: 100vh;
+	padding: 32px 8px;
+}
+
+.card {
+	background: $card-bg;
+	border: 4px solid $primary;
+	border-radius: 0;
+	box-shadow: 0 0 0 4px #222, 0 0 0 8px $primary;
+	padding: 24px;
+	margin-bottom: 24px;
+	width: 100%;
+	max-width: 400px;
+	transition: background 0.3s;
+}
+.theme-light .card {
+	background: $card-bg-light;
+	color: #222;
+}
+
+.task-list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	width: 100%;
+	max-width: 400px;
+	box-sizing: border-box;
+}
+.task-item {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	background: transparent;
+	border-bottom: 2px solid $primary;
+	padding: 12px 0;
+	font-size: 1rem;
+}
+.task-item.completed {
+	text-decoration: line-through;
+	opacity: 0.6;
+}
+.task-input {
+	width: 100%;
+	padding: 8px;
+	font-family: inherit;
+	font-size: 1rem;
+	border: 2px solid $primary;
+	background: #333;
+	color: #f4f4f4;
+	margin-bottom: 16px;
+	outline: none;
+}
+.theme-light .task-input {
+	background: #fff;
+	color: #222;
+}
+.button {
+	font-family: inherit;
+	font-size: 1rem;
+	background: $primary;
+	color: #fff;
+	border: none;
+	padding: 8px 16px;
+	margin-left: 8px;
+	cursor: pointer;
+	box-shadow: 0 2px 0 #222;
+	transition: background 0.2s;
+}
+.button:hover {
+	background: darken($primary, 10%);
+}
+
+@media (max-width: 500px) {
+	.app-container {
+		padding: 8px 2px;
+	}
+	.card {
+		padding: 12px;
+		max-width: 98vw;
+	}
+	.task-input {
+		font-size: 0.8rem;
+	}
+	.button {
+		font-size: 0.8rem;
+		padding: 6px 10px;
+	}
+}
+
+.app-container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: flex-start;
+	min-height: 100vh;
+	padding: 32px 8px;
+}
+
+.card {
+	background: var(--card-bg, $card-bg);
+	border: 4px solid $primary;
+	border-radius: 0;
+	box-shadow: 0 0 0 4px #222, 0 0 0 8px $primary;
+	padding: 24px;
+	margin-bottom: 24px;
+	width: 100%;
+	max-width: 400px;
+	transition: background 0.3s;
+}
+.dark .card {
+	--card-bg: #333;
+}
+.light .card {
+	--card-bg: #fff;
+}
+
+.task-list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+.task-item {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	background: transparent;
+	border-bottom: 2px solid $primary;
+	padding: 12px 0;
+	font-size: 1rem;
+}
+.task-item.completed {
+	text-decoration: line-through;
+	opacity: 0.6;
+}
+.task-input {
+	width: 100%;
+	padding: 8px;
+	font-family: inherit;
+	font-size: 1rem;
+	border: 2px solid $primary;
+	background: #fff;
+	margin-bottom: 16px;
+	outline: none;
+}
+.dark .task-input {
+	background: #333;
+	color: #f4f4f4;
+}
+.button {
+	font-family: inherit;
+	font-size: 1rem;
+	background: $primary;
+	color: #fff;
+	border: none;
+	padding: 8px 16px;
+	margin-left: 8px;
+	cursor: pointer;
+	box-shadow: 0 2px 0 #222;
+	transition: background 0.2s;
+}
+.button:hover {
+	background: darken($primary, 10%);
+}
+
+@media (max-width: 500px) {
+	.app-container {
+		padding: 8px 2px;
+	}
+	.card {
+		padding: 12px;
+		max-width: 98vw;
+	}
+	.task-input {
+		font-size: 0.8rem;
+	}
+	.button {
+		font-size: 0.8rem;
+		padding: 6px 10px;
+	}
+}
